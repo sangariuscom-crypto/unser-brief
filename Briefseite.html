@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Eine kleine Frage</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  padding: 24px; background: #f5f2ed; color: #302d2a;
+  font-family: Georgia, "Times New Roman", serif;
+}
+main {
+  width: min(100%, 680px); background: #fffdfa; border: 1px solid #e8e0d7;
+  border-radius: 18px; padding: clamp(24px, 6vw, 48px);
+  box-shadow: 0 12px 40px rgba(50,40,30,.07);
+}
+h1 { font-weight: normal; font-size: clamp(25px, 5vw, 34px); text-align: center; margin: 0 0 12px; }
+.intro { text-align: center; color: #716961; line-height: 1.6; margin-bottom: 28px; }
+label { display: block; margin-bottom: 9px; font-size: 15px; }
+input {
+  width: 100%; padding: 15px 14px; border: 1px solid #d8cec3; border-radius: 10px;
+  font: 16px system-ui, sans-serif; background: white; color: #302d2a;
+}
+button {
+  margin-top: 14px; width: 100%; padding: 14px; border: 0; border-radius: 10px;
+  background: #51483f; color: white; font-size: 16px; cursor: pointer;
+}
+#error { color: #9c3939; min-height: 22px; font: 14px system-ui, sans-serif; margin-top: 10px; }
+#letter { display: none; white-space: pre-wrap; line-height: 1.85; font-size: 17px; }
+.note { text-align: center; color: #8a8178; font: 12px system-ui, sans-serif; margin-top: 25px; }
+</style>
+</head>
+<body>
+<main>
+  <section id="gate">
+    <h1>Eine kleine Frage</h1>
+    <p class="intro">Wann hat unsere gemeinsame Geschichte begonnen?</p>
+    <form id="form">
+      <label for="date">Unser Zusammenkommensdatum</label>
+      <input id="date" type="text" inputmode="numeric" autocomplete="off" placeholder="TT.MM.JJJJ" aria-label="Datum">
+      <button type="submit">Weiter</button>
+      <div id="error" role="status"></div>
+    </form>
+  </section>
+  <article id="letter"></article>
+  <p class="note" id="foot"> </p>
+</main>
+<script>
+const correctDate = "25.07.2024";
+const letterText = "Ich weiß ehrlich gesagt gar nicht so richtig, wo ich anfangen soll. Ich sitze hier und versuche irgendwie die richtigen Worte zu finden, aber ich weiß auch, dass Worte mittlerweile wahrscheinlich das Letzte sind, was du hören möchtest.\n\nUnd ich kann das verstehen.\n\nIch weiß, dass ich dein Vertrauen verletzt habe und ich weiß auch, dass es nicht einfach nur darum geht, dass ich GTA gespielt habe, obwohl wir eine Abmachung hatten. Es geht um so viel mehr als das Spiel. Es geht darum, dass wir etwas miteinander vereinbart hatten, dass du mir vertraut hast und ich mich nicht daran gehalten habe. Und als wäre das nicht schon schlimm genug gewesen, habe ich danach auch noch meinen Online-Status ausgeschaltet, damit du nicht sehen kannst, ob ich spiele.\n\nWenn ich ehrlich bin, weiß ich selbst nicht, was ich mir dabei gedacht habe. Ich war so auf das Spiel fixiert und wollte unbedingt weiterspielen, dass ich in dem Moment überhaupt nicht richtig darüber nachgedacht habe, was ich damit eigentlich kaputt mache. Aber das soll keine Ausrede sein. Ich hätte jederzeit aufhören können. Ich hätte warten können. Ich hätte einfach ehrlich sein können.\n\nUnd genau das habe ich nicht gemacht.\n\nWas mich daran auch so beschäftigt ist, dass du dich eigentlich darauf verlassen können solltest, dass ich mich an Dinge halte, die wir miteinander abmachen. Du solltest nicht überlegen müssen, ob ich dir die Wahrheit sage oder ob ich irgendetwas verheimliche. Du solltest nicht das Gefühl haben, dass du mir hinterherlaufen oder mich kontrollieren musst, damit ich mich an unsere Vereinbarungen halte.\n\nUnd ich glaube, ich habe dir genau dieses Gefühl gegeben.\n\nMir ist auch bewusst, dass ich in der Vergangenheit schon öfter Dinge gesagt und Versprechen gemacht habe, die ich am Ende nicht so eingehalten habe, wie ich es hätte tun müssen. Und ich verstehe, dass es irgendwann einfach nur noch anstrengend und enttäuschend ist, immer wieder irgendwelche Worte zu hören und dann doch wieder enttäuscht zu werden.\n\nIch möchte dir deshalb auch nicht wieder erzählen, dass ab jetzt alles anders wird oder dass ich dir verspreche, dass so etwas nie wieder passiert. Ich glaube, du hast solche Sätze schon oft genug gehört. Und ich verstehe, wenn du sie momentan einfach nicht mehr hören kannst.\n\nIch finde es einfach traurig, dass ich selbst dazu beigetragen habe, dass du mir nicht mehr so vertrauen kannst, wie du es eigentlich solltest. Denn gerade du solltest dich bei mir sicher fühlen können. Du solltest wissen, dass ich deine Gefühle ernst nehme und dass mir unsere Abmachungen genauso wichtig sind wie dir.\n\nUnd es tut mir wirklich leid, dass ich dir das momentan nicht gezeigt habe.\n\nIch denke auch die ganze Zeit darüber nach, dass wir uns in drei Wochen eigentlich verloben wollten. Wir haben über unsere gemeinsame Zukunft gesprochen, über Dinge, die wir zusammen erleben und aufbauen möchten und darüber, dass wir irgendwann unser ganzes Leben miteinander verbringen wollen.\n\nUnd wenn ich daran denke, wird mir bewusst, dass ich mich manchmal viel zu sehr auf den Moment konzentriere und dabei vergesse, was ich eigentlich habe und was mir wirklich wichtig ist.\n\nEin Spiel ist ein Spiel. Egal wie sehr ich mich darauf gefreut habe oder wie sehr ich unbedingt weiterspielen wollte. Nichts davon ist wichtiger als das Vertrauen zwischen uns. Und ich hätte in diesem Moment einfach anders handeln müssen.\n\nIch will auch nicht, dass du denkst, dass ich dir das alles schreibe, weil ich jetzt unbedingt möchte, dass du mir verzeihst oder dass zwischen uns sofort wieder alles gut ist. Ich weiß, dass ich das nicht verlangen kann. Und ich weiß auch, dass ich kein Recht darauf habe, dass du nach einer Entschuldigung einfach wieder zur Tagesordnung übergehst.\n\nDu hast deine Gründe, warum du gerade Abstand möchtest und warum du momentan keine Nachrichten, keine Entschuldigungen und keine Versprechen mehr hören möchtest. Auch wenn es mir schwerfällt, möchte ich das respektieren.\n\nIch möchte einfach, dass du weißt, dass ich mir Gedanken darüber mache. Nicht nur darüber, wie ich dich wieder glücklich machen kann oder wie wir diesen Streit möglichst schnell hinter uns bringen, sondern auch darüber, warum ich überhaupt so gehandelt habe und warum ich in solchen Momenten nicht an das denke, was eigentlich wirklich zählt.\n\nIch weiß nicht, wie lange du brauchst, um das alles zu verarbeiten. Ich weiß auch nicht, was gerade in deinem Kopf vorgeht und wie du über uns denkst. Ich möchte dich auch nicht dazu drängen, mir darauf eine Antwort zu geben.\n\nIch wollte einfach einmal versuchen, meine Gedanken aufzuschreiben, ohne dich mit irgendwelchen Versprechen zu überschütten oder von dir zu erwarten, dass du mir sofort verzeihst.\n\nEs tut mir leid. Nicht nur für das, was passiert ist, sondern auch dafür, dass ich dich überhaupt in eine Situation gebracht habe, in der du an meinem Vertrauen und an meinen Worten zweifeln musst.\n\nDu hast es verdient, dass man dich ernst nimmt, dass man ehrlich zu dir ist und dass du dich auf den Menschen an deiner Seite verlassen kannst.\n\nUnd ich hätte dir genau das zeigen müssen.";
+document.getElementById("form").addEventListener("submit", function(event) {
+  event.preventDefault();
+  const entered = document.getElementById("date").value.trim();
+  if (entered === correctDate) {
+    document.getElementById("gate").style.display = "none";
+    const letter = document.getElementById("letter");
+    letter.textContent = letterText;
+    letter.style.display = "block";
+    document.getElementById("foot").textContent = "";
+  } else {
+    document.getElementById("error").textContent = "Das Datum stimmt noch nicht. Versuch es noch einmal.";
+  }
+});
+</script>
+</body>
+</html>
